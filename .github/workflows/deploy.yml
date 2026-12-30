@@ -9,9 +9,6 @@ on:
       - main
       - develop
 
-env:
-  AWS_REGION: eu-west-2
-  ECR_REPOSITORY: devops-training-app
 
 # Top-level permissions required for OIDC token generation
 permissions:
