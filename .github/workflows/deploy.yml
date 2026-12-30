@@ -4,11 +4,6 @@ on:
   push:
     branches:
       - '**' # Triggers on all branches (main, develop, feature/*, etc.)
-  pull_request:
-    branches:
-      - main
-      - develop
-
 
 # Top-level permissions required for OIDC token generation
 permissions:
